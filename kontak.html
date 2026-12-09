@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak - Budaya Jogjakarta</title>
+  <link rel="stylesheet" href="jogjastyle.css">
+</head>
+<body>
+
+  <header>
+    <h2>Budaya Jogja</h2>
+    <nav>
+      <a href="jogja.html">Beranda</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="galeri.html">Galeri &amp; Video</a>
+      <a href="jogja.html#sitemap">Sitemap</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <section id="kontak" class="abu">
+    <h2>Kirim Pesan</h2>
+    <form onsubmit="return cekForm()">
+      <label>Nama</label>
+      <input type="text" id="nama">
+      <label>Email</label>
+      <input type="text" id="email">
+      <label>Pesan</label>
+      <textarea id="isi" rows="4"></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <section id="riwayat">
+    <h2>Riwayat Pesan</h2>
+    <div id="daftarPesan">
+      <p class="kosong">Belum ada pesan. Kirim pesan lewat form di atas.</p>
+    </div>
+    <button type="button" id="tombolHapus" onclick="hapusRiwayat()">Hapus Riwayat</button>
+  </section>
+
+  <footer>
+    <p>&copy;Budaya Jogjakarta</p>
+  </footer>
+
+  <script src="jogjascript.js"></script>
+</body>
+</html>

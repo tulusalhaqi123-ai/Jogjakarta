@@ -1,0 +1,156 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  line-height: 1.6;
+  background-color: rgb(244, 244, 205);
+  color: rgb(158, 46, 5);
+}
+
+header {
+  background-color: rgb(158, 46, 5);
+  color: ivory;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid gold;
+}
+
+header h2 {
+  margin: 0;
+  color: gold;
+}
+
+nav a {
+  color: ivory;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+nav a:hover {
+  color: gold;
+}
+
+section {
+  padding: 40px 30px;
+}
+
+h2 {
+  color: rgb(158, 46, 5);
+}
+
+.abu {
+  background-color: rgb(158, 46, 5);
+  color: ivory;
+}
+
+.abu h2 {
+  color: gold;
+}
+
+.hero {
+  background-color: ivory;
+  color: rgb(158, 46, 5);
+  text-align: center;
+  padding: 80px 20px;
+  border-bottom: 3px solid gold;
+}
+
+.hero h2 {
+  color: rgb(158, 46, 5);
+}
+
+button {
+  background-color: gold;
+  color: rgb(158, 46, 5);
+  border: 2px solid gold;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: rgb(158, 46, 5);
+  color: gold;
+}
+
+img {
+  width: 30%;
+  height: 200px;
+  object-fit: cover;
+  margin: 5px;
+  border: 3px solid gold;
+}
+
+video {
+  max-width: 100%;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  background-color: ivory;
+  color: rgb(158, 46, 5);
+  border: 2px solid gold;
+  border-radius: 4px;
+}
+
+form button {
+  margin-top: 15px;
+}
+
+footer {
+  background-color: rgb(158, 46, 5);
+  color: gold;
+  text-align: center;
+  padding: 15px;
+  border-top: 3px solid gold;
+}
+
+/* riwayat pesan */
+#riwayat {
+  border-top: 3px solid gold;
+}
+
+.kartu-pesan {
+  background-color: ivory;
+  border-left: 5px solid rgb(158, 46, 5);
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.kartu-pesan h4 {
+  margin: 0;
+}
+
+.kartu-pesan small {
+  color: rgb(140, 100, 60);
+}
+
+.kartu-pesan p {
+  margin: 8px 0 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.kosong {
+  font-style: italic;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+  }
+
+  img {
+    width: 100%;
+  }
+}
